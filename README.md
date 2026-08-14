@@ -2,7 +2,7 @@
 
 # Hi, I'm Sarbajit Paul Bappy
 
-### Final-Year Computer Science Student | AI/ML Researcher  
+### Graduate Computer Science Student | AI/ML Researcher  
 **Deep Learning • Computer Vision • Explainable AI**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-0284c7?style=for-the-badge&logo=vercel&logoColor=white)](https://sarbajit-bappy.vercel.app/)
@@ -16,7 +16,7 @@
 
 ## About Me
 
-I am a **final-year Computer Science and Engineering student** at **Daffodil International University**, with **Erasmus+ exchange experience** at **Mälardalen University, Sweden**.  
+I am a **graduate Computer Science and Engineering student** at **Daffodil International University**, with **Erasmus+ exchange experience** at **Mälardalen University, Sweden**.  
 My primary interests lie in **Deep Learning**, **Computer Vision**, and **Explainable AI**, particularly for **healthcare and agricultural applications**.
 
 ---
