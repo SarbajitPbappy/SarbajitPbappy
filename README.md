@@ -32,8 +32,8 @@ My primary interests lie in **Deep Learning**, **Computer Vision**, and **Explai
 ---
 
 ## Academic & Professional Roles
-
-- **Teaching Assistant**, Daffodil International University (Oct 2025 – Present)
+- **Lecturer**, Daffodil International University (June 2026 – Present)
+- **Teaching Assistant**, Daffodil International University (Oct 2025 – June 2026)
 - **Vice Chair (Technical)**, IEEE DIU SB CS Chapter (2024–2025)
 - **Secretary**, IEEE DIU SB WIE Affinity Group (2024–2025)
 
